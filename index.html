@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="LYD 23 Studios — A World of Our Own. Independent streetwear and creative expression."
+  >
+
+  <title>LYD 23 Studios — A World of Our Own</title>
+  <link rel="icon" type="image/jpeg" href="images/LOGO.jpeg">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ==================================
+       NAVIGATION
+  ================================== -->
+
+  <header class="site-header">
+
+    <nav class="navbar container" aria-label="Main navigation">
+
+      <a href="#home" class="brand" aria-label="LYD Studios home">
+        <img
+          src="images/LOGO.jpeg"
+          alt="LYD Studios logo"
+          class="brand-logo"
+        >
+        <span>LYD STUDIOS</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+
+        <a href="#campaign">Campaign</a>
+
+        <a href="#studio">About</a>
+
+        <a href="#shop">Collection ↗</a>
+
+      </div>
+
+      <button
+        type="button"
+        id="cart-toggle"
+        class="cart-toggle"
+        aria-label="Open shopping cart"
+        aria-controls="cart-drawer"
+        aria-expanded="false"
+      >
+        CART
+        <span id="cart-count" aria-live="polite">0</span>
+      </button>
+
+    </nav>
+
+  </header>
+
+
+  <main id="home">
+
+    <!-- ==================================
+         CAMPAIGN / HERO
+    ================================== -->
+
+    <section class="hero" id="campaign">
+
+      <div class="hero-image">
+
+        <img
+          src="images/model.jpeg"
+          alt="LYD Studios campaign model"
+        >
+
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content container">
+
+        <div class="hero-topline">
+          <span>LYD 23 STUDIOS</span>
+          <span>EST. 2023</span>
+        </div>
+
+        <div class="hero-main">
+
+          <p class="eyebrow hero-eyebrow">
+            INDEPENDENT STREETWEAR
+          </p>
+
+          <h1>
+            MADE TO<br>
+            STAND APART<span class="hero-dot">.</span>
+          </h1>
+
+          <div class="hero-bottom">
+
+            <p>
+              More than clothing.<br>
+              A world of our own.
+            </p>
+
+            <a href="#shop" class="hero-button">
+              EXPLORE COLLECTION
+              <span>↗</span>
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="hero-footer">
+
+          <span>LYD / CAMPAIGN 001</span>
+
+          <span>SCROLL TO EXPLORE ↓</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================
+         STUDIO
+    ================================== -->
+
+    <section class="studio section-padding" id="studio">
+
+      <div class="container">
+
+        <div class="section-top">
+
+          <span class="eyebrow">
+            01 / THE STUDIO
+          </span>
+
+          <span class="section-line"></span>
+
+          <span class="eyebrow">
+            ESTABLISHED 2023
+          </span>
+
+        </div>
+
+        <div class="studio-grid">
+
+          <div class="studio-left">
+
+            <div class="studio-logo-wrap">
+
+              <img
+                src="images/LOGO.jpeg"
+                alt="LYD Studios"
+                class="studio-logo"
+              >
+
+            </div>
+
+            <h2>
+              A WORLD<br>
+              OF OUR <em>OWN.</em>
+            </h2>
+
+          </div>
+
+          <div class="studio-right">
+
+            <span class="eyebrow">
+              THE LYD PHILOSOPHY
+            </span>
+
+            <h3>
+              From the graphic<br>
+              to the street.
+            </h3>
+
+            <p>
+              LYD Studios is an independent creative
+              expression built around individuality,
+              culture, and everyday style.
+            </p>
+
+            <p>
+              Every piece represents an idea.
+              Every collection tells a story.
+              We create for those who choose
+              to stand apart.
+            </p>
+
+            <a href="#shop" class="text-link">
+              DISCOVER THE COLLECTION
+              <span>↗</span>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================
+         COLLECTION
+    ================================== -->
+
+    <section class="collection section-padding" id="shop">
+
+      <div class="container">
+
+        <div class="section-top">
+
+          <span class="eyebrow">
+            02 / THE COLLECTION
+          </span>
+
+          <span class="section-line"></span>
+
+          <span class="eyebrow">
+            LYD 23 STUDIOS
+          </span>
+
+        </div>
+
+        <div class="collection-heading">
+
+          <div>
+
+            <p class="eyebrow">
+              EXPLORE THE COLLECTION
+            </p>
+
+            <h2>
+              THE<br>
+              COLLECTION<span>.</span>
+            </h2>
+
+          </div>
+
+          <p class="collection-intro">
+            Essentials designed with intention.
+            Explore the pieces that define
+            our world. Mock prices shown in ZAR; payment is not available yet.
+          </p>
+
+        </div>
+
+        <!-- JavaScript generates categories here -->
+
+        <div
+          class="categories"
+          id="categories"
+        ></div>
+
+
+        <!-- PRODUCT DISPLAY -->
+
+        <section
+          class="product-area"
+          id="product-area"
+          hidden
+          aria-label="Selected clothing category"
+        >
+
+          <div class="product-area-header">
+
+            <button
+              type="button"
+              id="back-button"
+              class="back-button"
+            >
+              ← Back to Collections
+            </button>
+
+            <span class="eyebrow">
+              LYD 23 / COLLECTION
+            </span>
+
+          </div>
+
+          <nav class="collection-breadcrumb" aria-label="Collection breadcrumb">
+            <a href="#home">Home</a>
+            <span aria-hidden="true">/</span>
+            <button type="button" id="collections-breadcrumb">Collections</button>
+            <span aria-hidden="true">/</span>
+            <span id="category-breadcrumb" aria-current="page"></span>
+          </nav>
+
+          <div class="product-heading">
+
+            <h3 id="category-title"></h3>
+
+            <p>
+              Explore colour and size options.
+              Collection preview only.
+            </p>
+
+          </div>
+
+          <div
+            class="products-grid"
+            id="products"
+          ></div>
+
+        </section>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================
+         MORE FROM LYD
+    ================================== -->
+
+    <section class="more-section section-padding">
+
+      <div class="container">
+
+        <div class="section-top">
+
+          <span class="eyebrow">
+            03 / MORE FROM LYD
+          </span>
+
+          <span class="section-line"></span>
+
+          <span class="eyebrow">
+            THE NEXT CHAPTER
+          </span>
+
+        </div>
+
+        <div class="more-grid">
+
+          <!-- IMAGE STAYS ON THE LEFT -->
+
+          <div class="more-image">
+
+            <img
+              src="images/models.jpeg"
+              alt="LYD Studios clothing campaign"
+              loading="lazy"
+            >
+
+          </div>
+
+          <!-- TEXT STAYS ON THE RIGHT -->
+
+          <div class="more-content">
+
+            <span class="eyebrow">
+              MORE FROM LYD
+            </span>
+
+            <h2>
+              COMING<br>
+              INTO<br>
+              <em>FOCUS.</em>
+            </h2>
+
+            <p>
+              The story continues.
+              New ideas, new perspectives,
+              and new expressions of LYD Studios.
+            </p>
+
+            <a href="#campaign" class="text-link">
+              BACK TO THE CAMPAIGN
+              <span>↗</span>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ==================================
+       SHOPPING CART
+  ================================== -->
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="false"
+    aria-label="Shopping cart"
+    aria-hidden="true"
+  >
+    <header class="cart-header">
+      <h2>
+        YOUR CART
+        <span id="cart-title-count">(0)</span>
+      </h2>
+
+      <button
+        type="button"
+        id="cart-close"
+        class="cart-close"
+        aria-label="Close shopping cart"
+      >
+        CLOSE
+      </button>
+    </header>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <footer class="cart-summary">
+      <div class="cart-summary-row">
+        <span>SUBTOTAL</span>
+        <strong id="cart-subtotal">R0.00</strong>
+      </div>
+
+      <div class="cart-summary-row">
+        <span>DELIVERY</span>
+        <strong id="cart-delivery">To be confirmed</strong>
+      </div>
+
+      <div class="cart-summary-row cart-total-row">
+        <span>TOTAL</span>
+        <strong id="cart-total">To be confirmed</strong>
+      </div>
+
+      <div class="cart-actions">
+        <button type="button" id="continue-shopping" class="cart-continue">
+          Continue Shopping
+        </button>
+        <button type="button" id="checkout-button" class="cart-checkout" disabled>
+          Proceed to Checkout
+        </button>
+      </div>
+    </footer>
+  </aside>
+
+  <section
+    class="checkout-view"
+    id="checkout-view"
+    aria-labelledby="checkout-title"
+    hidden
+  >
+    <div class="checkout-shell">
+      <header class="checkout-header">
+        <a href="#home" class="checkout-brand" aria-label="LYD Studios home">
+          <img src="images/LOGO.jpeg" alt="" class="checkout-logo">
+          <span>LYD STUDIOS</span>
+        </a>
+        <button type="button" id="checkout-close" class="checkout-close">
+          ← Back to Store
+        </button>
+      </header>
+
+      <div class="checkout-layout">
+        <form class="checkout-form" id="checkout-form" novalidate>
+          <div class="checkout-heading">
+            <span class="eyebrow">Place Order Request</span>
+            <h1 id="checkout-title">Delivery Details</h1>
+          </div>
+
+          <fieldset class="checkout-fieldset">
+            <legend>Customer information</legend>
+            <div class="checkout-fields">
+              <label>
+                <span>Full Name</span>
+                <input type="text" name="fullName" autocomplete="name" required>
+              </label>
+              <label>
+                <span>Email Address</span>
+                <input type="email" name="email" autocomplete="email" required>
+              </label>
+              <label>
+                <span>Contact Number</span>
+                <input type="tel" name="phone" autocomplete="tel" required>
+              </label>
+              <label class="checkout-full">
+                <span>Delivery Address</span>
+                <input type="text" name="address" autocomplete="street-address" required>
+              </label>
+              <label>
+                <span>City</span>
+                <input type="text" name="city" autocomplete="address-level2" required>
+              </label>
+              <label>
+                <span>Province</span>
+                <input type="text" name="province" autocomplete="address-level1" required>
+              </label>
+              <label>
+                <span>Postal Code</span>
+                <input type="text" name="postalCode" autocomplete="postal-code" required>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="checkout-fieldset">
+            <legend>Payment</legend>
+            <div class="payment-placeholder">
+              <strong id="payment-heading">Secure PayFast checkout</strong>
+              <p id="payment-message">
+                Online payment is unavailable until real product prices, delivery,
+                PayFast credentials, and a public HTTPS address are configured.
+              </p>
+              <ul id="payment-methods" class="payment-methods" aria-label="Payment methods"></ul>
+              <a
+                id="checkout-whatsapp-link"
+                class="checkout-whatsapp-link"
+                href="https://wa.me/27608676999"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Questions about your order? Chat with LYD on WhatsApp</a>
+            </div>
+          </fieldset>
+
+          <p class="checkout-form-error" id="checkout-form-error" role="alert"></p>
+          <button type="submit" class="place-order-button" id="place-order-button" disabled>
+            Payments Not Configured
+          </button>
+        </form>
+
+        <aside class="checkout-summary" aria-label="Order summary">
+          <h2>Order Summary</h2>
+          <div id="checkout-items" class="checkout-items"></div>
+          <div class="checkout-totals">
+            <div><span>Subtotal</span><strong id="checkout-subtotal">R0.00</strong></div>
+            <div><span>Delivery</span><strong id="checkout-delivery">To be confirmed</strong></div>
+            <div class="checkout-total-row"><span>Total</span><strong id="checkout-total">To be confirmed</strong></div>
+          </div>
+          <p class="delivery-note" id="delivery-note"></p>
+        </aside>
+      </div>
+
+      <div class="order-confirmation" id="order-confirmation" hidden>
+        <span class="eyebrow" id="confirmation-status-label">Order Status</span>
+        <h1>Thank you.</h1>
+        <p id="confirmation-message">Your order payment status will appear here.</p>
+        <div id="confirmation-details" class="confirmation-details"></div>
+        <button type="button" id="refresh-order-status" class="checkout-close" hidden>
+          Refresh payment status
+        </button>
+        <button type="button" id="confirmation-close" class="place-order-button">
+          Continue Shopping
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <a
+    class="whatsapp-float"
+    id="whatsapp-float"
+    href="https://wa.me/27608676999"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with LYD 23 Studios on WhatsApp"
+    title="Chat with LYD 23 Studios"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M16.04 3C9.04 3 3.34 8.67 3.34 15.65c0 2.23.59 4.39 1.71 6.29L3.2 28.8l7.04-1.84a12.8 12.8 0 0 0 5.82 1.4h.01c7.02 0 12.73-5.67 12.73-12.65 0-3.39-1.33-6.57-3.75-8.96A12.68 12.68 0 0 0 16.04 3Zm0 23.2h-.01c-1.82 0-3.6-.49-5.15-1.41l-.37-.22-4.18 1.09 1.12-4.06-.24-.39a10.54 10.54 0 0 1-1.62-5.56c0-5.82 4.77-10.56 10.65-10.56 2.85 0 5.52 1.1 7.54 3.1a10.45 10.45 0 0 1 3.12 7.46c0 5.83-4.77 10.55-10.86 10.55Zm5.84-7.9c-.32-.16-1.91-.93-2.2-1.04-.3-.1-.5-.16-.71.16-.21.32-.81 1.04-.99 1.25-.18.21-.36.24-.67.08-.32-.16-1.34-.49-2.55-1.57-.94-.83-1.58-1.85-1.77-2.16-.18-.32-.02-.49.14-.65.15-.14.32-.37.47-.55.16-.18.21-.31.32-.52.1-.21.05-.4-.03-.55-.08-.16-.71-1.71-.97-2.35-.26-.63-.52-.54-.71-.55h-.61c-.21 0-.55.08-.84.4-.29.32-1.1 1.07-1.1 2.62s1.13 3.04 1.29 3.25c.16.21 2.22 3.38 5.37 4.74.75.32 1.33.52 1.79.66.75.24 1.43.2 1.97.12.6-.09 1.91-.78 2.18-1.53.27-.76.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- ==================================
+       FOOTER
+  ================================== -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+
+          <h2>
+            LYD<br>
+            STUDIOS<span>.</span>
+          </h2>
+
+          <p>
+            A WORLD OF OUR OWN.
+          </p>
+
+        </div>
+
+        <div class="footer-links">
+
+          <a href="#campaign">Campaign</a>
+
+          <a href="#studio">About</a>
+
+          <a href="#shop">Collection</a>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <span>
+          © <span id="year"></span> LYD 23 STUDIOS
+        </span>
+
+        <span>
+          INDEPENDENT BY DESIGN.
+        </span>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>

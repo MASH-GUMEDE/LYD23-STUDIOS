@@ -1,0 +1,68 @@
+[
+  {
+    "id": "short",
+    "name": "Short Sleeve T-shirts",
+    "type": "tshirt",
+    "price": 699,
+    "products": [
+      "Essential Short Sleeve",
+      "Signature Graphic Tee",
+      "Studio Classic Tee"
+    ]
+  },
+  {
+    "id": "long",
+    "name": "Long Sleeve T-shirts",
+    "type": "longsleeve",
+    "price": 899,
+    "products": [
+      "Essential Long Sleeve",
+      "Studio Long Sleeve",
+      "Graphic Long Sleeve"
+    ]
+  },
+  {
+    "id": "hoodies",
+    "name": "Hoodies",
+    "type": "hoodie",
+    "price": 1499,
+    "products": [
+      "Essential Hoodie",
+      "Signature Hoodie",
+      "Studio Oversized Hoodie"
+    ]
+  },
+  {
+    "id": "pants",
+    "name": "Pants",
+    "type": "pants",
+    "price": 1299,
+    "products": [
+      "Classic Pants",
+      "Studio Cargo Pants",
+      "Essential Joggers"
+    ]
+  },
+  {
+    "id": "jerseys",
+    "name": "Jerseys",
+    "type": "jersey",
+    "price": 1199,
+    "products": [
+      "Classic Jersey",
+      "Signature Jersey",
+      "Studio Jersey"
+    ]
+  },
+  {
+    "id": "caps",
+    "name": "Caps",
+    "type": "cap",
+    "price": 499,
+    "products": [
+      "Classic Cap",
+      "Signature Cap",
+      "Studio Cap"
+    ]
+  }
+]
